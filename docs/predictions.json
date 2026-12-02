@@ -1,9 +1,24 @@
 {
-  "generated_at": "2026-12-01T10:05:08Z",
-  "date": "2026-12-01",
-  "stocks_analyzed": 49,
+  "generated_at": "2026-12-02T16:57:33Z",
+  "date": "2026-12-02",
+  "stocks_analyzed": 48,
   "regime": "choppy",
-  "buys": [],
+  "buys": [
+    {
+      "rank": 1,
+      "ticker": "NVDA",
+      "score": 0.6212,
+      "bounce_score": 0.55,
+      "sentiment_score": 0.0,
+      "confidence": "MED",
+      "sector": "?",
+      "signal": "Mixed signals",
+      "ret_3d": 0.0075,
+      "ret_20d": -0.2664,
+      "rsi_5": 45.9,
+      "vol_spike": 0.28
+    }
+  ],
   "shorts": [],
   "blocked": []
 }
