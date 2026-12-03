@@ -1,22 +1,50 @@
 {
-  "generated_at": "2026-12-02T16:57:33Z",
-  "date": "2026-12-02",
+  "generated_at": "2026-12-03T21:06:01Z",
+  "date": "2026-12-03",
   "stocks_analyzed": 48,
   "regime": "choppy",
   "buys": [
     {
       "rank": 1,
       "ticker": "NVDA",
-      "score": 0.6212,
+      "score": 0.6261,
       "bounce_score": 0.55,
       "sentiment_score": 0.0,
       "confidence": "MED",
       "sector": "?",
       "signal": "Mixed signals",
-      "ret_3d": 0.0075,
-      "ret_20d": -0.2664,
-      "rsi_5": 45.9,
-      "vol_spike": 0.28
+      "ret_3d": -0.0114,
+      "ret_20d": -0.2464,
+      "rsi_5": 44.5,
+      "vol_spike": 0.67
+    },
+    {
+      "rank": 2,
+      "ticker": "ADI",
+      "score": 0.6025,
+      "bounce_score": 0.35,
+      "sentiment_score": 0.5778,
+      "confidence": "MED",
+      "sector": "?",
+      "signal": "Strong momentum",
+      "ret_3d": 0.0428,
+      "ret_20d": -0.0993,
+      "rsi_5": 54.9,
+      "vol_spike": 0.6
+    },
+    {
+      "rank": 3,
+      "ticker": "MSFT",
+      "score": 0.5893,
+      "bounce_score": 0.65,
+      "sentiment_score": 0.2105,
+      "confidence": "MED",
+      "sector": "?",
+      "signal": "RSI oversold + Sharp pullback + Near BB low",
+      "ret_3d": -0.0412,
+      "ret_20d": -0.1579,
+      "rsi_5": 17.4,
+      "vol_spike": 0.67
     }
   ],
   "shorts": [],
