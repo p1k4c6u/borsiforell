@@ -1,38 +1,9 @@
 {
-  "generated_at": "2026-12-09T06:00:22Z",
-  "date": "2026-12-09",
-  "stocks_analyzed": 49,
+  "generated_at": "2026-12-10T09:53:04Z",
+  "date": "2026-12-10",
+  "stocks_analyzed": 48,
   "regime": "choppy",
-  "buys": [
-    {
-      "rank": 1,
-      "ticker": "NVDA",
-      "score": 0.5388,
-      "bounce_score": 0.65,
-      "sentiment_score": 0.1818,
-      "confidence": "LOW",
-      "sector": "?",
-      "signal": "RSI oversold + Sharp pullback + Near BB low",
-      "ret_3d": -0.1375,
-      "ret_20d": -0.272,
-      "rsi_5": 22.1,
-      "vol_spike": 0.61
-    },
-    {
-      "rank": 2,
-      "ticker": "JPM",
-      "score": 0.5065,
-      "bounce_score": 0.65,
-      "sentiment_score": 0.2692,
-      "confidence": "LOW",
-      "sector": "?",
-      "signal": "RSI oversold + Oversold bounce",
-      "ret_3d": -0.0292,
-      "ret_20d": -0.0893,
-      "rsi_5": 21.4,
-      "vol_spike": 1.48
-    }
-  ],
+  "buys": [],
   "shorts": [],
   "blocked": []
 }
