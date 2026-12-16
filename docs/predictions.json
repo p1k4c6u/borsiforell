@@ -1,52 +1,9 @@
 {
-  "generated_at": "2026-12-15T15:35:01Z",
-  "date": "2026-12-15",
+  "generated_at": "2026-12-16T09:34:28Z",
+  "date": "2026-12-16",
   "stocks_analyzed": 49,
   "regime": "choppy",
   "buys": [],
-  "shorts": [
-    {
-      "rank": 1,
-      "ticker": "CSCO",
-      "score": 0.1716,
-      "bounce_score": 0.0,
-      "sentiment_score": 0.6957,
-      "confidence": "HIGH",
-      "sector": "?",
-      "signal": "Sector weak",
-      "ret_3d": 0.0165,
-      "ret_20d": 0.2483,
-      "rsi_5": 68.9,
-      "vol_spike": 0.17
-    },
-    {
-      "rank": 2,
-      "ticker": "IBM",
-      "score": 0.2242,
-      "bounce_score": 0.0,
-      "sentiment_score": 0.1,
-      "confidence": "HIGH",
-      "sector": "?",
-      "signal": "Sector weak + Sharp pullback",
-      "ret_3d": -0.0529,
-      "ret_20d": 0.0871,
-      "rsi_5": 38.8,
-      "vol_spike": 0.19
-    },
-    {
-      "rank": 3,
-      "ticker": "META",
-      "score": 0.2486,
-      "bounce_score": 0.0,
-      "sentiment_score": 0.6667,
-      "confidence": "HIGH",
-      "sector": "?",
-      "signal": "Sector weak + Strong momentum",
-      "ret_3d": 0.0326,
-      "ret_20d": 0.0704,
-      "rsi_5": 60.7,
-      "vol_spike": 0.24
-    }
-  ],
+  "shorts": [],
   "blocked": []
 }
