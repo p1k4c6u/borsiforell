@@ -1,24 +1,9 @@
 {
-  "generated_at": "2026-12-22T02:49:05Z",
-  "date": "2026-12-22",
+  "generated_at": "2026-12-23T01:34:41Z",
+  "date": "2026-12-23",
   "stocks_analyzed": 49,
   "regime": "choppy",
-  "buys": [
-    {
-      "rank": 1,
-      "ticker": "LLY",
-      "score": 0.5088,
-      "bounce_score": 0.65,
-      "sentiment_score": 0.4167,
-      "confidence": "LOW",
-      "sector": "?",
-      "signal": "RSI oversold + Sector strong + Near BB low",
-      "ret_3d": -0.0125,
-      "ret_20d": -0.0242,
-      "rsi_5": 14.6,
-      "vol_spike": 1.04
-    }
-  ],
+  "buys": [],
   "shorts": [],
   "blocked": []
 }
